@@ -2,7 +2,7 @@
 
 Recursive Self-Improvement（递归自我改进）领域的研究洞察项目。
 
-> **English**: A tier-graded research-insight library on **Recursive Self-Improvement (RSI)** — self-improving AI across four layers (weights / context / code & tools / research process), plus a governance & measurement line (oversight, task-horizon benchmarks). **170 works tracked** (36 launch seeds + 134 later entries #37–#170 incl. the industry batch, the Anthropic zeta result, the harness-subdomain sweep with nine deep reads (SPADE / HarnessX / JIT-Agent / EvoX / SimpleTES / Adaptive Auto-Harness / SkyDiscover / ModularRSI / HCL), rolling light-evaluation batches of watch entries, the reference-cluster adjudication batch, the edge-pool clearing batch, Piccolo (#99, Alibaba's decision-model RSI), and the Nov 16–20 flood batch (#100–#149: RSI-Prime, BaseRSI, the weight-self-rewrite line, RSIBench-Infra, Resolution Hypothesis, AdaObs and the Feedback-Free negative result)), adjudicated (T1–T4) under the credibility rubric inherited from the sister library (experiment scale / institution / community traction / open-source auditability + adoption / recency ≤2y), with one **RSI-specific clause: self-improvement claims must be auditable** — "the agent says it got better" is not evidence; held-out evaluation or third-party replication is required. Notes are in Chinese; the tier tables are language-light.
+> **English**: A tier-graded research-insight library on **Recursive Self-Improvement (RSI)** — self-improving AI across four layers (weights / context / code & tools / research process), plus a governance & measurement line (oversight, task-horizon benchmarks). **206 works tracked** (36 launch seeds + 170 later entries #37–#206 incl. the industry batch, the Anthropic zeta result, the harness-subdomain sweep with nine deep reads (SPADE / HarnessX / JIT-Agent / EvoX / SimpleTES / Adaptive Auto-Harness / SkyDiscover / ModularRSI / HCL), rolling light-evaluation batches of watch entries, the reference-cluster adjudication batch, the edge-pool clearing batch, Piccolo (#99, Alibaba's decision-model RSI), and the Nov 16–20 flood batch (#100–#149: RSI-Prime, BaseRSI, the weight-self-rewrite line, RSIBench-Infra, Resolution Hypothesis, AdaObs and the Feedback-Free negative result)), adjudicated (T1–T4) under the credibility rubric inherited from the sister library (experiment scale / institution / community traction / open-source auditability + adoption / recency ≤2y), with one **RSI-specific clause: self-improvement claims must be auditable** — "the agent says it got better" is not evidence; held-out evaluation or third-party replication is required. Notes are in Chinese; the tier tables are language-light.
 
 > **免责声明**：本项目所有分析、评估和结论均为个人主观看法，针对特定场景（LLM 训练/研究环节的自改进闭环 + agent 自改系统的演进追踪）进行的判断，不代表任何官方立场，也不构成对任何论文或方法的权威评价。论文的梯队划分、价值标记和行动建议仅为本项目内部工作参考。
 
@@ -92,7 +92,7 @@ rsi-insights/
 │   ├── SelfWSP_深度分析.md                  # #154 深读文档（2026-11-25，深读批次㉒——归因解剖：随机对照三连）
 │   ├── Blind_深度分析.md                    # #157 深读文档（2026-11-25，深读批次㉒——检测缺口：触发瓶颈定理）
 │   ├── 引用名册.md                      # 按轴引用名册（五簇 ≥93 名归类决定+入库判定规则，2026-11-17 归类批次⑮）
-│   ├── 白话总结.md                      # 全库零门槛版本（170 条/38 篇深读浓缩成人话，2026-11-26 计数同步）
+│   ├── 白话总结.md                      # 全库零门槛版本（206 条/38 篇深读浓缩成人话，2026-12-01 计数同步）
 │   └── Watchlist_2026Q4.md             # 2026Q4 热度扫描 watch 名单（未评估，凭标题+热度收录）
 └── README.md
 ```
