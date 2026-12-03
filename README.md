@@ -2,7 +2,7 @@
 
 Recursive Self-Improvement（递归自我改进）领域的研究洞察项目。
 
-> **English**: A tier-graded research-insight library on **Recursive Self-Improvement (RSI)** — self-improving AI across four layers (weights / context / code & tools / research process), plus a governance & measurement line (oversight, task-horizon benchmarks). **209 works tracked** (36 launch seeds + 173 later entries #37–#209 incl. the industry batch, the Anthropic zeta result, the harness-subdomain sweep with nine deep reads (SPADE / HarnessX / JIT-Agent / EvoX / SimpleTES / Adaptive Auto-Harness / SkyDiscover / ModularRSI / HCL), rolling light-evaluation batches of watch entries, the reference-cluster adjudication batch, the edge-pool clearing batch, Piccolo (#99, Alibaba's decision-model RSI), the Nov 16–20 flood batch (#100–#149: RSI-Prime, BaseRSI, the weight-self-rewrite line, RSIBench-Infra, Resolution Hypothesis, AdaObs and the Feedback-Free negative result), and the Google Cloud CRSI pair (GUARD #113 + SIM #207, deep-read 2026-12-01 after a WeChat tip), and the first public account of RSI applied to a full frontier pre-training run (801-30B-A3B #208, SII & Xinxu AI, deep-read 2026-12-02), and its 9x-scale successor with the first controlled same-budget data-wall arms and a student-beats-teacher result (Nex-N3-266B-Base #209, SII, deep-read 2026-12-03)), adjudicated (T1–T4) under the credibility rubric inherited from the sister library (experiment scale / institution / community traction / open-source auditability + adoption / recency ≤2y), with one **RSI-specific clause: self-improvement claims must be auditable** — "the agent says it got better" is not evidence; held-out evaluation or third-party replication is required. Notes are in Chinese; the tier tables are language-light.
+> **English**: A tier-graded research-insight library on **Recursive Self-Improvement (RSI)** — self-improving AI across four layers (weights / context / code & tools / research process), plus a governance & measurement line (oversight, task-horizon benchmarks). **209 works tracked** (36 launch seeds + 173 later entries #37–#209 incl. the industry batch, the Anthropic zeta result, the harness-subdomain sweep with nine deep reads (SPADE / HarnessX / JIT-Agent / EvoX / SimpleTES / Adaptive Auto-Harness / SkyDiscover / ModularRSI / HCL), rolling light-evaluation batches of watch entries, the reference-cluster adjudication batch, the edge-pool clearing batch, Piccolo (#99, Alibaba's decision-model RSI, deep-read 2026-12-03 and upgraded to high-value with institutionalized controlled comparisons), the Nov 16–20 flood batch (#100–#149: RSI-Prime, BaseRSI, the weight-self-rewrite line, RSIBench-Infra, Resolution Hypothesis, AdaObs and the Feedback-Free negative result), and the Google Cloud CRSI pair (GUARD #113 + SIM #207, deep-read 2026-12-01 after a WeChat tip), and the first public account of RSI applied to a full frontier pre-training run (801-30B-A3B #208, SII & Xinxu AI, deep-read 2026-12-02), and its 9x-scale successor with the first controlled same-budget data-wall arms and a student-beats-teacher result (Nex-N3-266B-Base #209, SII, deep-read 2026-12-03)), adjudicated (T1–T4) under the credibility rubric inherited from the sister library (experiment scale / institution / community traction / open-source auditability + adoption / recency ≤2y), with one **RSI-specific clause: self-improvement claims must be auditable** — "the agent says it got better" is not evidence; held-out evaluation or third-party replication is required. Notes are in Chinese; the tier tables are language-light.
 
 > **免责声明**：本项目所有分析、评估和结论均为个人主观看法，针对特定场景（LLM 训练/研究环节的自改进闭环 + agent 自改系统的演进追踪）进行的判断，不代表任何官方立场，也不构成对任何论文或方法的权威评价。论文的梯队划分、价值标记和行动建议仅为本项目内部工作参考。
 
@@ -50,7 +50,7 @@ Recursive Self-Improvement（递归自我改进）领域的研究洞察项目。
 | 工作者·快速查结论 | [`关键Takeaway.md`](docs/关键Takeaway.md) | [高价值] 家族 31 条一句话结论（白话与细节之间的中间层） |
 | 查具体某篇工作 | [`论文总表.md`](docs/论文总表.md) | 98 条主表：梯队/标记/机构/venue/一句话核心+建库 changelog |
 | 写论文要引用 | [`引用名册.md`](docs/引用名册.md) | 入库判定规则 R1-R3+五簇名册+撞名警示（Lin 三重/Chen 四重——子域引用一律带 arXiv ID） |
-| 深入某一篇 | `docs/*_深度分析.md`（46 篇） | 单篇深读：受控对照/读数对表/诚实边界逐项核 |
+| 深入某一篇 | `docs/*_深度分析.md`（47 篇） | 单篇深读：受控对照/读数对表/诚实边界逐项核 |
 | 库维护/增量追踪 | [`Watchlist_2026Q4.md`](docs/Watchlist_2026Q4.md)+总表 changelog | 触发器/待办/批次记录（内部工作文档） |
 
 ## 目录结构
@@ -98,7 +98,7 @@ rsi-insights/
 │   ├── SelfWSP_深度分析.md                  # #154 深读文档（2026-11-25，深读批次㉒——归因解剖：随机对照三连）
 │   ├── Blind_深度分析.md                    # #157 深读文档（2026-11-25，深读批次㉒——检测缺口：触发瓶颈定理）
 │   ├── 引用名册.md                      # 按轴引用名册（五簇 ≥93 名归类决定+入库判定规则，2026-11-17 归类批次⑮）
-│   ├── 白话总结.md                      # 全库零门槛版本（209 条/46 篇深读浓缩成人话，2026-12-03 计数同步）
+│   ├── 白话总结.md                      # 全库零门槛版本（209 条/47 篇深读浓缩成人话，2026-12-03 计数同步）
 │   ├── 分域地图.md                        # 应用域轴索引（A 语言/B 具身/C 科研/D 基建测量/E 长尾——2026-12-01 设立，209 条全标注）
 │   └── Watchlist_2026Q4.md             # 2026Q4 热度扫描 watch 名单（未评估，凭标题+热度收录）
 └── README.md
