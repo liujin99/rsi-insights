@@ -80,6 +80,7 @@ Recursive Self-Improvement（递归自我改进）领域的研究洞察项目。
 rsi-insights/
 ├── docs/   # 分析文档 56 个：论文总表.md（全 318 条主表 + 建库 changelog）+ 关键Takeaway.md（59 条）+ 深度分析 49 篇
 │           #   + 分域地图.md / 引用名册.md / 白话总结.md / RSI全景图与核心未解决问题.md / Watchlist_2026Q4.md
+├── LICENSE # MIT
 └── README.md
 ```
 
@@ -344,3 +345,7 @@ rsi-insights/
 - **2026-11-17（一）**：业界收集批次①
 - **2026-11-16（二）**：增补 #37 RSI Arena（Bake AI×HF×Scale AI，COLM 2026）为 T1 [高价值] + README 重点关注①（用户指定重点跟踪）
 - **2026-11-16（一）**：建库——种子 36 篇（T1×9 / T2×15 / T3×8 / T4×4），工业实战精选 1 席（AlphaEvolve〔一档〕）+ 候选观察席 2
+
+## License
+
+MIT — 见 [`LICENSE`](LICENSE)。
