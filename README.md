@@ -2,7 +2,7 @@
 
 Recursive Self-Improvement（递归自我改进）领域的研究洞察项目。
 
-> **English**: A tier-graded research-insight library on **Recursive Self-Improvement (RSI)** — self-improving AI across four layers (weights / context / code & tools / research process) plus a governance & measurement line. **318 works tracked / 49 deep reads / 59 takeaways**, adjudicated T1–T4 under a standing credibility rubric (experiment scale / institution / community traction / open-source auditability + adoption / recency ≤2y) with one **RSI-specific clause: self-improvement claims must be auditable** — "the agent says it got better" is not evidence; held-out evaluation or third-party replication required. Focus lens: **LLM-domain RSI (A 域) first**. Notes in Chinese; tier tables language-light.
+> **English**: A tier-graded research-insight library on **Recursive Self-Improvement (RSI)** — self-improving AI across four layers (weights / context / code & tools / research process) plus a governance & measurement line. **319 works tracked / 49 deep reads / 60 takeaways**, adjudicated T1–T4 under a standing credibility rubric (experiment scale / institution / community traction / open-source auditability + adoption / recency ≤2y) with one **RSI-specific clause: self-improvement claims must be auditable** — "the agent says it got better" is not evidence; held-out evaluation or third-party replication required. Focus lens: **LLM-domain RSI (A 域) first**. Notes in Chinese; tier tables language-light.
 
 > **免责声明**：本项目所有分析、评估和结论均为个人主观看法，针对特定场景（LLM 训练/研究环节的自改进闭环 + agent 自改系统的演进追踪）进行的判断，不代表任何官方立场，也不构成对任何论文或方法的权威评价。论文的梯队划分、价值标记和行动建议仅为本项目内部工作参考。
 
@@ -52,7 +52,7 @@ Recursive Self-Improvement（递归自我改进）领域的研究洞察项目。
 | 只想了解一下 | 白话总结 → 本 README | 白话版读完接本页：**领域现状快照**+L1-L5 主分类轴+核心问题+可信度准则 |
 | **RSI 相关工作者** | [`RSI全景图与核心未解决问题.md`](docs/RSI全景图与核心未解决问题.md) | **领域主文档**：五层证据强度地图+六大开放问题+全部横向结论（harness sweep/基建审计/批次注记在此滚动）——选题与判断的地图 |
 | 工作者·快速查结论 | [`关键Takeaway.md`](docs/关键Takeaway.md) | [高价值] 家族 59 条一句话结论（白话与细节之间的中间层） |
-| 查具体某篇工作 | [`论文总表.md`](docs/论文总表.md) | 318 条主表：梯队/标记/机构/venue/一句话核心+建库 changelog |
+| 查具体某篇工作 | [`论文总表.md`](docs/论文总表.md) | 319 条主表：梯队/标记/机构/venue/一句话核心+建库 changelog |
 | 写论文要引用 | [`引用名册.md`](docs/引用名册.md) | 入库判定规则 R1-R3+五簇名册+撞名警示（Lin 三重/Chen 四重——子域引用一律带 arXiv ID） |
 | 深入某一篇 | `docs/*_深度分析.md`（49 篇） | 单篇深读：受控对照/读数对表/诚实边界逐项核 |
 | 库维护/增量追踪 | [`Watchlist_2026Q4.md`](docs/Watchlist_2026Q4.md)+总表 changelog | 触发器/待办/批次记录（内部工作文档） |
@@ -78,7 +78,7 @@ Recursive Self-Improvement（递归自我改进）领域的研究洞察项目。
 ## 目录结构
 ```
 rsi-insights/
-├── docs/   # 分析文档 56 个：论文总表.md（全 318 条主表 + 建库 changelog）+ 关键Takeaway.md（59 条）+ 深度分析 49 篇
+├── docs/   # 分析文档 56 个：论文总表.md（全 319 条主表 + 建库 changelog）+ 关键Takeaway.md（60 条）+ 深度分析 49 篇
 │           #   + 分域地图.md / 引用名册.md / 白话总结.md / RSI全景图与核心未解决问题.md / Watchlist_2026Q4.md
 ├── LICENSE # MIT
 └── README.md
